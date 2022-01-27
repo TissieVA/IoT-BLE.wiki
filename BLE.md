@@ -19,7 +19,7 @@ The main function start by calling all the init functions, after this the advert
 ### Initialization of timers
 timers_init initializes the timer we will be using for the app. 
 
-![timers](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/Timers_init.png)
+![timers](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/Timers_init.jpg)
 
 ### Services
 In the services_init function we initilialize the services we are going to use for the Bluetooth connection between the OCTA and a smartphone. For example the nus will be initiated in this function. 
