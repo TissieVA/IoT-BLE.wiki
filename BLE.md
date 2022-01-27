@@ -69,12 +69,12 @@ In power_management_init we initialize the power management function.
 ### UART data handler 
 In nus_data_handler we handle the data which was received via BLE and send it to the UART module. We use a for loop to place the received data in a buffer which we then put on the UART using app_uart_put. 
 
-![nus_data_handler](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/nus_data_handler.jpg)
+![nus_data_handler](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/Nus_data_handler.jpg)
 
 ### Error handler 
 In nrf_qwr_error_handler we handle our nrf_errors using APP_ERROR_HANDLER
 
-![nrf_qwr_error](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/nrf_qwr_error.jpg)
+![nrf_qwr_error](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/nrf_qwr_error_handler.jpg)
 
 ### Advertising event handler
 In on_adv_evt we handle the advertising events. When our device receives an event that it should fast advertise, then it will indicate that it is advertising. When our BLE module goes into idle state it will call the sleep_mode_enter function and go to sleep.
