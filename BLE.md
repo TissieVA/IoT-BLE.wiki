@@ -84,7 +84,7 @@ In on_adv_evt we handle the advertising events. When our device receives an even
 ### Bluetooth event handler
 In ble_evt_handler we handle the BLE events. When a device connects to the BLE chip it will send a message over the UART saying that a device has been connected, same for disconnecting.
 
-![ble_evt_handler](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/ble_evt_handler.jpg)
+![ble_evt_handler](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/ble_evt_handler2.jpg)
 
 ### GATT event handler
 In gatt_evt_handler we handle the events from the GATT library 
