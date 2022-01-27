@@ -17,9 +17,7 @@ The main function start by calling all the init functions, after this the advert
 ## Inits
 
 ### Initialization of timers
-timers_init initiliazes the timer we will be using for the app. 
-
-"foto timers_init"
+timers_init initializes the timer we will be using for the app. 
 
 ![timers](https://github.com/TissieVA/IoT-BLE/blob/master/nRF5_SDK_17.1.0_ddde560/BLE_docs/images/Timers_init.png)
 
